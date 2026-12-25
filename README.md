@@ -11,7 +11,7 @@
 [![Target SDK](https://img.shields.io/badge/Target%20SDK-36-3DDC84)](app/build.gradle.kts)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2.0-7F52FF?logo=kotlin&logoColor=white)](app/build.gradle.kts)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)](app/build.gradle.kts)
-[![Release](https://img.shields.io/github/v/release/h1r4Ik/buckwheat-master?include_prereleases&label=Release)](https://github.com/h1r4Ik/buckwheat-master/releases)
+[![Release](https://img.shields.io/github/v/release/h1r4Ik/buckwheat-releases?include_prereleases&label=Release)](https://github.com/h1r4Ik/buckwheat-releases/releases)
 
 [Features](#-key-features) • [Screenshots](#-screenshots) • [Tech Stack](#-tech-stack--architecture) • [Build from Source](#-getting-started) • [CI/CD](#-cicd--releases) • [Privacy](#-privacy--permissions) • [License](#-license)
 
